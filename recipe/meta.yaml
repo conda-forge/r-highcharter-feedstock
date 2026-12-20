@@ -3,7 +3,7 @@
 
 package:
   name: r-highcharter
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c52d3146522aac45afa9ca89622516bf5eacbc6ef684301c049aa110b7dac452
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
